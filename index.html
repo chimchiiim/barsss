@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#080b18">
-<title>NEON БАРС — личный учебный кабинет</title>
+<title>Расчет оценок</title>
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap');
 :root{--bg:#080b18;--panel:#11172b;--panel2:#161e38;--line:#283451;--txt:#f4f6ff;--muted:#929dbb;--cyan:#4df6e3;--pink:#ff54d8;--violet:#a18aff;--green:#73f7a4;--red:#ff718f;--yellow:#ffd36b}
@@ -13,9 +13,9 @@ header{display:flex;align-items:center;justify-content:space-between;gap:14px;ma
 @media(max-width:580px){.app{padding:16px 12px 40px}.version-grid,.cards{grid-template-columns:1fr}.version-card{min-height:220px}.form-grid{grid-template-columns:1fr}.work{grid-template-columns:minmax(0,1fr) 65px 65px 20px;gap:5px}.work input{padding:7px 5px}.result{align-items:flex-start;flex-direction:column}.page-head{flex-direction:column}.nav{grid-template-columns:repeat(3,1fr)}header{margin-bottom:20px}}
 </style></head>
 <body><div class="app">
-<header><div class="brand"><div class="logo">✳</div><div><b>NEON БАРС</b><small>PERSONAL ACADEMIC HUB</small></div></div><div class="head-actions"><button class="btn" id="switchVersion">Версия: —</button><button class="icon" id="globalSettings" title="Настройки">⚙</button></div></header>
+<header><div class="brand"><div class="logo">✳</div></div><div class="head-actions"><button class="btn" id="switchVersion">Версия: —</button><button class="icon" id="globalSettings" title="Настройки">⚙</button></div></header>
 <section id="welcome">
- <div class="hero"><div class="eyebrow">Твой учебный навигатор</div><h1>Управляй оценками.<br><span class="gradient">Планируй свой результат.</span></h1><p class="sub">Выбери формат кабинета. Сокращённая версия — всё необходимое для расчёта и планирования. Полная — расширенная аналитика, календарь, достижения и инструменты для управления учёбой.</p></div>
+ <h1>Управляй оценками.<br><span class="gradient">Планируй свой результат.</span></h1><p class="sub">Выбери формат кабинета. Сокращённая версия — всё необходимое для расчёта и планирования. Полная — расширенная аналитика, календарь, достижения и инструменты для управления учёбой.</p></div>
  <div class="version-grid">
   <article class="version-card"><span class="pill">Лаконично и по делу</span><h2>Сокращённая версия</h2><p>Калькулятор семестровой и итоговой оценки, сценарии «что если», целевая оценка, индикатор риска, список дисциплин и резервное копирование.</p><button class="primary" data-version="compact">Открыть сокращённую →</button></article>
   <article class="version-card full"><span class="pill">Максимум возможностей</span><h2>Полная версия</h2><p>Весь функционал сокращённой версии плюс аналитика и графики, история оценок, учебный календарь, заметки, достижения, симулятор сессии и учебный аналитик.</p><button class="primary" data-version="full">Открыть полную →</button></article>
